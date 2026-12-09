@@ -1,9 +1,5 @@
-///////////////NO TOCAR!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-//este es el que quedo en la publicacion
-//porque parce que funciona JAJAJJAJAJ
 /////////////////MOD17a3 500m anual
 
-//formulaDORA
 //Forraje disponible intercoironal= 156.47+1.074(Forraje disponible Oliva-172.87)
 
 //PPNA= PPN/0.475*0.2365
@@ -21,7 +17,6 @@
 // EPSG:4326 + AOI usuario + gráfico + CSV + GeoTIFF
 // ======================================================
 var EMS= ee.FeatureCollection (users/pparedes91/EMS_latlong)
-// CAMBIAR POR TU ASSET
 var areaModelo = ee.FeatureCollection(EMS);
 
 // Años disponibles
