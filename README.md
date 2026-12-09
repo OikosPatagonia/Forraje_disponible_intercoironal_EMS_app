@@ -8,5 +8,7 @@ Forraje disponible intercoironal= 156.47+1.074(Forraje disponible Oliva-172.87)
 donde:
 
 PPNA= PPN/0.475*0.2365
+
 IC=-5.71+(0.7154*SQRT (PPNA))
+
 forraje disponible oliva= PPNA*IC/100
