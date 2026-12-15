@@ -5,11 +5,11 @@ D. Ferrante, P.Paredes y D. Maglione, En Revisión. RIA XXXX).
 
 Para el cálculo de Forraje disponible del estrato intecoironal la app utiliza la ecuación:
 
-Forraje disponible intercoironal= 1.02 * Forraje disponible Oliva - 22.959
+$Forraje disponible intercoironal= 1.02 * Forraje disponible Oliva - 22.959$
 
 donde:
 
-//Oliva et al. 2019 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13408
+de Oliva et al. 2019 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13408
 
 Forraje disponible Oliva= PPNA* IC/100
 
