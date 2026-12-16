@@ -1,10 +1,13 @@
 /////////////////MOD17a3 500m anual
 
-//Forraje disponible intercoironal= 156.47+1.074(Forraje disponible Oliva-172.87)
-
-//PPNA= PPN/0.475*0.2365
-//IC=-5.71+(0.7154*SQRT (PPNA))
-//forraje disponible oliva= PPNA*IC/100
+/*Para el cálculo de Forraje disponible del estrato intecoironal la app utiliza la ecuación:
+Forrajedisponibleintercoironal=1.02*ForrajedisponibleOliva-22.959
+donde:
+de Oliva et al. 2019 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13408
+ForrajedisponibleOliva=PPNA*I C⁄100
+PPNA=PP N⁄0.475*0.2365
+IC=-5.71+(0.7154*SQRT(PPNA))
+*/
 
 
 // ======================================================
