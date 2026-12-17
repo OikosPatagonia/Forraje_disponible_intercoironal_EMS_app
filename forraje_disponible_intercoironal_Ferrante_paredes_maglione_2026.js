@@ -1,13 +1,19 @@
-/////////////////MOD17a3 500m anual
+//forraje disponible del estrato intercoironal para la Estepa Magallánica Seca. 
+//Resultado del trabajo *Estimation of forage availability in the grasslands 
+//of southern Patagonia using medium spatial resolution imagery* (
+//D. Ferrante, P.Paredes y D. Maglione, En Revisión. RIA XXXX)
 
-/*Para el cálculo de Forraje disponible del estrato intecoironal la app utiliza la ecuación:
-Forrajedisponibleintercoironal=1.02*ForrajedisponibleOliva-22.959
-donde:
-de Oliva et al. 2019 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13408
-ForrajedisponibleOliva=PPNA*I C⁄100
-PPNA=PP N⁄0.475*0.2365
-IC=-5.71+(0.7154*SQRT(PPNA))
-*/
+////////**************Calculo de Forraje disponible del estrato Intercoironal********** 
+//*****************Estepa Magallánica Seca*********************
+//Utilizando MOD17a3 500m anual
+
+//Forraje disponible intercoironal= (1.02* Forraje disponible Oliva)-22.959
+
+//Oliva et al. 2019 https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.13408
+//Forraje disponible Oliva= PPNA* IC/100
+//PPNA= PPN/0.475*0.2365
+//IC=-5.71+(0.7154*SQRT (PPNA))
+//forraje disponible oliva= PPNA*IC/100
 
 
 // ======================================================
@@ -19,7 +25,8 @@ IC=-5.71+(0.7154*SQRT(PPNA))
 // APP ULTRA ESTABLE - MOD17A3HGF Forraje DORA
 // EPSG:4326 + AOI usuario + gráfico + CSV + GeoTIFF
 // ======================================================
-var EMS= ee.FeatureCollection (users/pparedes91/EMS_latlong)
+var EMS= ee.FeatureCollection ('projects/appagropecuarias/assets/EMS')
+// CAMBIAR POR TU ASSET
 var areaModelo = ee.FeatureCollection(EMS);
 
 // Años disponibles
@@ -66,9 +73,8 @@ function calcularForraje(img) {
     .rename('Forraje_Oliva');
 
   var forrajeINTER = forrajeOliva
-    .subtract(172.87)
-    .multiply(1.074)
-    .add(156.47)
+     .multiply(1.02)
+    .subtract(22.959)
     .rename('Forraje_INTER');
 
   // IMPORTANTE:
