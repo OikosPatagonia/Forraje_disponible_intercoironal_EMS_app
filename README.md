@@ -1,9 +1,11 @@
 [![DOI](https://zenodo.org/badge/github/1480922865.svg)](https://doi.org/10.5281/zenodo.25244869)
 
-# Forraje_disponible_intercoironal_EMS_app
+# Forraje Disponible Intercoironal EMS
 En este repositorio se encontrará la aplicación para calcular el forraje disponible del estrato intercoironal para la Estepa Magallánica Seca. 
 Resultado del trabajo *Estimation of forage availability in the grasslands of southern Patagonia using medium spatial resolution imagery* (
 D. Ferrante, P.Paredes y D. Maglione, En Revisión. RIA XXXX).
+
+Se generó una app de Google Earth Engine https://appagropecuarias-518416.projects.earthengine.app/view/forrajedisponibleintercoironalems para obtener de pológonos, información (Geotiff y serie de tiempo) de Forraje Disponible del Estrato Intercoironal en zonas de estepa.
 
 Para el cálculo de Forraje disponible del estrato intecoironal la app utiliza la ecuación:
 
