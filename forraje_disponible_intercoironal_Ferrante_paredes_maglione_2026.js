@@ -22,11 +22,11 @@
 // ======================================================
 
 //// ======================================================
-// APP ULTRA ESTABLE - MOD17A3HGF Forraje DORA
+// MOD17A3HGF Forraje
 // EPSG:4326 + AOI usuario + gráfico + CSV + GeoTIFF
 // ======================================================
 var EMS= ee.FeatureCollection ('projects/appagropecuarias/assets/EMS')
-// CAMBIAR POR TU ASSET
+// Estepa Magallánica Seca
 var areaModelo = ee.FeatureCollection(EMS);
 
 // Años disponibles
@@ -118,6 +118,16 @@ var titulo = ui.Label({
     fontSize: '20px'
   }
 });
+var autores = ui.Label({
+  value: 'D. Ferrante, P.Paredes y D. Maglione, En Revisión. RIA XXXX',
+  style: {
+    fontSize: '12px',
+    fontStyle: 'italic',
+    color: '#555555',
+    margin: '0px 8px 10px 8px'
+  }
+});
+
 var nota=ui.Label({
   value:'NOTA IMPORTANTE: El modelo se ajustó a áreas de estepa.\n' +
   'Por lo tanto, para calculo de media y serie, evitar dibujar en áreas de mallines ',
@@ -184,6 +194,7 @@ var manualPDF = ui.Label({
 });
 
 panel.add(titulo);
+panel.add(autores);
 panel.add(manualPDF);
 panel.add(instrucciones);
 panel.add(nota);
@@ -556,41 +567,7 @@ botonSerie.onClick(function() {
 
   salida.add(chart);
 });
-/*
-botonSerie.onClick(function() {
-  salida.clear();
 
-  var geom = getAoi();
-
-  if (geom === null) {
-    salida.add(ui.Label('Primero dibujá un polígono en el mapa.'));
-    return;
-  }
-
-  var serie = ui.Chart.image.series({
-    imageCollection: forrajeAnual.select('Forraje_INTER'),
-    region: geom,
-    reducer: ee.Reducer.mean(),
-    scale: 500,
-    xProperty: 'system:time_start'
-  })
-  .setChartType('LineChart')
-  .setOptions({
-    title: 'Serie anual de Forraje Intercoironal',
-    hAxis: {
-      title: 'Año',
-      format: 'yyyy'
-    },
-    vAxis: {
-      title: 'Forraje INTER'
-    },
-    pointSize: 5,
-    lineWidth: 2
-  });
-
-  salida.add(serie);
-});
-*/
 // ======================================================
 // 8. BOTÓN DESCARGAR CSV
 // ======================================================
@@ -676,6 +653,7 @@ botonRaster.onClick(function() {
 
   salida.add(ui.Label('Bandas: Forraje_INTER'));
 });
+
 
 // ======================================================
 // 10. BOTÓN LIMPIAR
