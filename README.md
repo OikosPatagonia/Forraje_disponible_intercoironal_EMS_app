@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25244869.svg)](https://doi.org/10.5281/zenodo.25244869) 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25244869-blue)](https://doi.org/10.5281/zenodo.25244869)
 
 # Forraje Disponible Intercoironal EMS
 En este repositorio se encontrará la aplicación para calcular el forraje disponible del estrato intercoironal para la Estepa Magallánica Seca. 
