@@ -20,3 +20,7 @@ $Forraje disponible Oliva= PPNA* IC/100$
 $PPNA= PPN/0.475*0.2365$
 
 $IC=-5.71+(0.7154*SQRT (PPNA))$
+
+## Cómo citar / How to cite
+
+DOI: https://doi.org/10.5281/zenodo.25244869
